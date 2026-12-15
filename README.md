@@ -1,6 +1,6 @@
 # Gaurav Sharma – portfolio
 
-Static site (HTML, CSS, plain JavaScript), hosted on Cloudflare at https://g11-sharma.g11-sharma.workers.dev
+Static site (HTML, CSS, plain JavaScript), hosted on Cloudflare at https://g11-sharma.netlify.app
 French by default; English with the EN button or `?lang=en`.
 
 - `index.html`, `css/`, `js/` – the homepage

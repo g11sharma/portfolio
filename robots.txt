@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://g11-sharma.g11-sharma.workers.dev/sitemap.xml
+Sitemap: https://g11-sharma.netlify.app/sitemap.xml
