@@ -108,7 +108,7 @@
 
   /* Contact form: Web3Forms (free). Get an access key at web3forms.com with your
      e-mail address and paste it here. Only a reply with success:true counts as sent. */
-  var WEB3FORMS_KEY = 'YOUR-WEB3FORMS-KEY';
+  var WEB3FORMS_KEY = '74247132-d518-426b-8559-c93590e1cd39';
   var form = document.getElementById('contactForm');
   var status = document.getElementById('formStatus');
   function show(msg, type) { status.textContent = msg; status.className = 'form-status' + (type ? ' is-' + type : ''); }
