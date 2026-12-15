@@ -1,6 +1,6 @@
 # Gaurav Sharma – portfolio
 
-Static site (HTML, CSS, plain JavaScript), hosted on Cloudflare Pages.
+Static site (HTML, CSS, plain JavaScript), hosted on Cloudflare at https://g11-sharma.g11-sharma.workers.dev
 French by default; English with the EN button or `?lang=en`.
 
 - `index.html`, `css/`, `js/` – the homepage
@@ -12,5 +12,5 @@ French by default; English with the EN button or `?lang=en`.
 - `js/live.js`: `GOATCOUNTER_CODE` (visit statistics, from goatcounter.com)
 - `js/script.js`: `WEB3FORMS_KEY` (contact form, from web3forms.com)
 
-## Cloudflare Pages
-Framework preset: None · Build command: empty · Output directory: `/`
+## Cloudflare
+Connected to this repo: every push to main redeploys. `tools/` and this README are not published (see .assetsignore).
