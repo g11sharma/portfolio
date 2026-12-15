@@ -138,5 +138,10 @@
     }).finally(function () { btn.disabled = false; });
   });
 
+  /* Demo videos: no autoplay for people who prefer reduced motion */
+  if (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    document.querySelectorAll('video[autoplay]').forEach(function (v) { v.removeAttribute('autoplay'); v.pause(); v.controls = true; });
+  }
+
   document.getElementById('year').textContent = new Date().getFullYear();
 })();

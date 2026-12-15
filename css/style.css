@@ -135,6 +135,12 @@ h2 { font-size: clamp(1.8rem, 3vw, 2.4rem); letter-spacing: -0.02em; margin-bott
 .fk-list { margin: 1rem 0; }
 .small-text { font-size: .95rem; }
 
+.shot.phone { border: 0; background: none; justify-self: center; width: 100%; max-width: 280px; }
+.shot.phone video { display: block; width: 100%; height: auto; border-radius: 34px; }
+.fk-fig { grid-column: 4 / 13; grid-row: 2; margin-top: 40px; }
+.fk-fig img { width: 100%; border: 1px solid var(--rule); }
+.fk-fig figcaption { margin-top: .5rem; }
+
 /* Consulting */
 .c-cols { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; }
 .dash li { position: relative; padding-left: 1.2rem; margin-bottom: .55rem; font-size: 1rem; }
@@ -190,6 +196,7 @@ h2 { font-size: clamp(1.8rem, 3vw, 2.4rem); letter-spacing: -0.02em; margin-bott
   .proj-wide .proj-meta { grid-column: 1 / -1; flex-direction: row; margin-bottom: .5rem; }
   .proj-wide .proj-text { grid-column: 1 / -1; grid-row: 2; margin-bottom: 1.5rem; }
   .proj-wide .shot { grid-column: 1 / -1; grid-row: 3; }
+  .fk-fig { grid-column: 1 / -1; grid-row: 4; margin-top: 32px; }
   .ledger-row { grid-template-columns: 1fr 1fr; }
   .tl-date { grid-column: 1 / 4; }
   .tl-body { grid-column: 4 / -1; }
