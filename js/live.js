@@ -8,7 +8,7 @@
      1. Create a free account at goatcounter.com and pick a code, e.g. "g11sharma".
      2. Put that code below and deploy. Dashboard: https://<code>.goatcounter.com */
   var GOATCOUNTER_CODE = 'YOUR-CODE';
-  var LIVE_HOSTS = ['g11-sharma.pages.dev'];
+  var LIVE_HOSTS = ['g11-sharma.g11-sharma.workers.dev'];
   if (GOATCOUNTER_CODE !== 'YOUR-CODE' && LIVE_HOSTS.indexOf(location.hostname) > -1) {
     var gc = document.createElement('script');
     gc.async = true;
