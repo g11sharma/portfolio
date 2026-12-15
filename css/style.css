@@ -128,6 +128,8 @@ h2 { font-size: clamp(1.8rem, 3vw, 2.4rem); letter-spacing: -0.02em; margin-bott
 .today-text { font-size: 1rem; margin-bottom: .4rem; }
 .today-sig { color: var(--muted); }
 
+.proj-text-only .proj-text { grid-column: 4 / 11; }
+
 /* Consulting */
 .c-cols { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; }
 .dash li { position: relative; padding-left: 1.2rem; margin-bottom: .55rem; font-size: 1rem; }
